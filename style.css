@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&Display=swap');
+body {
+  font-family: "Cairo";
+  sans-serif:direction;
+  rtl:text-aling,center;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding:0;
+}
+css id="k0y8k1"
+ container {
+   background: white;
+   width: 60%;
+   margin: 80px;
+   padding: 30px;
+   border-radius: 15px;
+   text-align: center;
+   box-shadow: 0 0 15px rgba(0,0,0.1);
+ }
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+h2 {
+  color: #555;
+  line-height: 1.8;
+  font-weight: 400;
+}
+btn-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
